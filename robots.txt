@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psychotherapie-koblentz-hitsch.at/sitemap.xml
