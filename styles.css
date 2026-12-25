@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light;
+  font-family: "Courier New", Courier, monospace;
+  color: #080808;
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+html, body { min-width: 320px; min-height: 100%; margin: 0; }
+body { min-height: 100svh; }
+.coming-soon {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(52px, 8.3vh, 104px);
+  padding: 48px 24px;
+  text-align: center;
+}
+.mark { display: block; width: clamp(260px, 26.5vw, 520px); height: auto; }
+h1 {
+  margin: 0;
+  font-size: clamp(22px, 2.1vw, 38px);
+  line-height: 1.35;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+@media (max-width: 600px) {
+  .coming-soon { gap: clamp(48px, 9vh, 84px); padding: 32px 22px; }
+  .mark { width: min(72vw, 330px); }
+  h1 { max-width: 15ch; font-size: clamp(20px, 5.2vw, 25px); letter-spacing: -0.055em; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mark, h1 { animation: arrive 650ms ease-out both; }
+  h1 { animation-delay: 100ms; }
+  @keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+}
